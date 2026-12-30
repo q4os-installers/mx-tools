@@ -1,0 +1,38 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: q4os-mxtools-common
+Source: https://github.com/q4os-installers/mx-tools
+Comment: This package contains only the Q4OS installer for MX Tools. MX Tools
+ themselves are not part of it: they are installed from the MX Linux
+ repositories and are covered by their own licenses. The MX Linux and antiX
+ public apt signing keys,
+ filesystem_common/etc/apt/trusted.gpg.d/mxrepos-krk.gpg, are included as
+ published by MX Linux.
+
+Files: *
+Copyright: 2021-2026 Jupiter4 foundation <q4os@q4os.org>
+License: GPL-3-with-Q4OS-terms
+
+License: GPL-3-with-Q4OS-terms
+ This program is free software: you can redistribute it and/or modify it
+ under the terms of version 3 of the GNU General Public License as published
+ by the Free Software Foundation.
+ .
+ Jupiter4 foundation is the proxy under section 14 of that license: later
+ versions apply only if it publicly accepts them.
+ .
+ This program is distributed in the hope that it will be useful, but WITHOUT
+ ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for
+ more details.
+ .
+ Additional terms under section 7 of the GNU GPL version 3:
+ 7(b): You must preserve the attribution "Q4OS by Jupiter4 foundation" in the
+ source and in the Appropriate Legal Notices displayed by the program. A
+ modified version shows it as "Based on Q4OS by Jupiter4 foundation".
+ 7(c): Modified versions must be marked as changed and must not be presented
+ as the original.
+ 7(e): No rights to the Q4OS name and logo are granted, beyond the
+ attribution required above.
+ .
+ On Debian systems, the full text of the GNU General Public License version 3
+ can be found in "/usr/share/common-licenses/GPL-3".
